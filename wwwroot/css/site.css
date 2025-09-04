@@ -1,0 +1,104 @@
+.product-list {
+    display: flex; /* Dùng flexbox ?? s?p x?p ngang */
+    gap: 20px; /* Kho?ng cách gi?a các s?n ph?m */
+    margin-bottom: 20px; /* Cách d??i 1 ?o?n */
+}
+
+.product {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    width: 200px; /* Chi?u r?ng m?i s?n ph?m */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.topbar {
+    background-color: #000;
+    padding: 0;             /* b? padding ? nav ?? d? ki?m soát */
+    display: flex;
+    gap: 20px;
+}
+
+.topbar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;       /* c?n gi?a ch? */
+    padding: 15px 0;          /* t?ng chi?u cao thanh bar */
+    transition: background-color 0.3s;
+}
+
+.topbar a:hover {
+    background-color: #222;   /* ??i màu trên toàn vùng */
+}
+/* Toàn b? khung sidebar */
+.category-list {
+    width: 250px; /* chi?u r?ng sidebar */
+    border: 1px solid #ccc; /* vi?n */
+    border-radius: 5px;
+    margin: 20px;
+    overflow: hidden; /* bo tròn g?n */
+}
+
+.section-title {
+    background-color: #007BFF; /* n?n xanh d??ng */
+    color: white; /* ch? tr?ng */
+    padding: 12px;
+    margin: 20px 0 15px 0; /* b? margin trên, có margin d??i */
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px 5px 0 0; /* bo tròn góc trên */
+}
+
+    /* Danh sách */
+    .category-list ul {
+        list-style: none; /* b? ch?m m?c ??nh */
+        margin: 0;
+        padding: 0;
+    }
+
+    .category-list li {
+        padding: 12px 20px; /* lùi ch? vào 20px */
+        border-bottom: 1px solid #ddd;
+        cursor: pointer;
+        transition: background 0.3s, color 0.3s;
+    }
+
+        .category-list li:last-child {
+            border-bottom: none; /* b? g?ch d??i ? m?c cu?i */
+        }
+
+        /* Hi?u ?ng hover */
+        .category-list li:hover {
+            background-color: #f0f0f0;
+            color: #007BFF;
+        }
+/* Footer */
+.footer {
+    background-color: #333; /* xám ??m */
+    color: #fff; /* ch? tr?ng */
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    margin-top: 40px; /* cách n?i dung trên */
+}
+
+/* C?t bên trái */
+.footer-left {
+    width: 50%;
+}
+
+/* C?t bên ph?i */
+.footer-right {
+    width: 50%;
+    text-align: right; /* c?n ch? v? bên ph?i */
+}
+
+/* Tiêu ?? trong footer */
+.footer h4 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    border-bottom: 2px solid #555;
+    padding-bottom: 5px;
+}
+
